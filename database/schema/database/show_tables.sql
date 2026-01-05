@@ -1,0 +1,1 @@
+SHOW TABLES FROM ticket_booking_system;

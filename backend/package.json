@@ -1,0 +1,39 @@
+{
+  "name": "ticket-booking-system-backend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Backend for the ticket booking system",
+  "main": "api/app.js",
+  "scripts": {
+    "start": "nodemon api/app.js",
+    "create:db": "node api/database/sync.js",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "prettier": "^3.6.2"
+  },
+    "prettier": {
+    "printWidth": 80,
+    "tabWidth": 2,
+    "useTabs": false,
+    "semi": true,
+    "singleQuote": true,
+    "trailingComma": "es5",
+    "bracketSpacing": true,
+    "arrowParens": "always",
+    "endOfLine": "auto"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.15.3",
+    "nanoid": "^5.1.6",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  }
+}

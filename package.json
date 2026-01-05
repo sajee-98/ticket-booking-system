@@ -1,0 +1,34 @@
+{
+  "name": "ticket-booking-system",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "A ticket booking system with a frontend, backend and database",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "frontend": "cd frontend && npm run dev",
+    "backend": "cd backend && npm run start",
+    "install:all": "concurrently \"npm run install:frontend\" \"npm run install:backend\"",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && npm install",
+    "create:db": "cd backend && npm run create:db",
+    "format": "prettier --write ."
+  },
+    "prettier": {
+    "printWidth": 80,
+    "tabWidth": 2,
+    "useTabs": false,
+    "semi": true,
+    "singleQuote": true,
+    "trailingComma": "es5",
+    "bracketSpacing": true,
+    "arrowParens": "always",
+    "endOfLine": "auto"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

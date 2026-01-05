@@ -1,0 +1,1 @@
+CREATE DATABSE IF NOT EXISTS ticket_booking_system;

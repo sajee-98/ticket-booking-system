@@ -1,0 +1,167 @@
+.promosContainer {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.backButton {
+  align-self: flex-start;
+  margin-bottom: 1rem;
+  background: none;
+  border: none;
+  color: #3182ce;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.backButton:hover,
+.backButton:focus {
+  color: #225ea8;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #2d3748;
+  text-align: center;
+}
+
+.promosList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.promoCard {
+  background: #f7fafc;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(49, 130, 206, 0.08);
+  padding: 1.5rem;
+  min-width: 220px;
+  max-width: 300px;
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.promoCode {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #2b6cb0;
+}
+
+.discount,
+.validity {
+  font-size: 1rem;
+  color: #4a5568;
+  margin-bottom: 0.25rem;
+}
+
+.detailsButton {
+  margin-top: 1rem;
+  background: #3182ce;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s;
+  cursor: pointer;
+  align-self: stretch;
+  text-align: center;
+}
+
+.detailsButton:hover,
+.detailsButton:focus {
+  background: #225ea8;
+}
+
+.createButton {
+  margin-top: 1.5rem;
+  background: #38a169;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s;
+  cursor: pointer;
+  align-self: center;
+}
+
+.createButton:hover,
+.createButton:focus {
+  background: #276749;
+}
+
+.noPromos {
+  color: #718096;
+  font-size: 1.1rem;
+  text-align: center;
+  width: 100%;
+}
+
+.errorBox {
+  color: #e53e3e;
+  background: #fff5f5;
+  border: 1px solid #fed7d7;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  width: 100%;
+  text-align: center;
+}
+
+/* Responsive styles */
+@media (max-width: 900px) {
+  .promosContainer {
+    max-width: 98vw;
+    padding: 1rem;
+    border-radius: 10px;
+  }
+  .promosList {
+    gap: 1rem;
+  }
+  .promoCard {
+    min-width: 160px;
+    max-width: 100%;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .promosContainer {
+    padding: 0.5rem;
+  }
+  .title {
+    font-size: 1.3rem;
+  }
+  .promoCard {
+    padding: 0.75rem;
+    border-radius: 8px;
+  }
+  .detailsButton,
+  .createButton {
+    font-size: 0.95rem;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+  }
+}

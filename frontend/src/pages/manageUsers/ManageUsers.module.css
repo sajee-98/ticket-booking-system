@@ -1,0 +1,140 @@
+.manageUsersContainer {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #2d3748;
+  text-align: center;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.usersTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: #f7fafc;
+  border-radius: 12px;
+  overflow: hidden;
+  min-width: 700px;
+}
+
+.usersTable th,
+.usersTable td {
+  padding: 0.9rem 1.2rem;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.usersTable th {
+  background: #e2e8f0;
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.usersTable tr:last-child td {
+  border-bottom: none;
+}
+
+.noUsers {
+  text-align: center;
+  color: #718096;
+  font-size: 1.1rem;
+  padding: 2rem 0;
+}
+
+.banButton {
+  background: #e53e3e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  transition: background 0.2s;
+}
+
+.banButton:hover,
+.banButton:focus {
+  background: #c53030;
+}
+
+.unbanButton {
+  background: #38a169;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  transition: background 0.2s;
+}
+
+.unbanButton:hover,
+.unbanButton:focus {
+  background: #276749;
+}
+
+.deleteButton {
+  background: #718096;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.deleteButton:hover,
+.deleteButton:focus {
+  background: #4a5568;
+}
+
+@media (max-width: 900px) {
+  .manageUsersContainer {
+    max-width: 98vw;
+    padding: 1rem;
+    border-radius: 10px;
+  }
+  .title {
+    font-size: 1.3rem;
+  }
+  .usersTable {
+    min-width: 600px;
+  }
+}
+
+@media (max-width: 600px) {
+  .manageUsersContainer {
+    padding: 0.5rem;
+  }
+  .usersTable {
+    min-width: 500px;
+  }
+  .banButton,
+  .unbanButton,
+  .deleteButton {
+    font-size: 0.95rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+  }
+}
